@@ -1,3 +1,3 @@
-# Arquivos gerados pela compilação
-*.class
-out/
+# Arquivos gerados ao executar o Python
+__pycache__/
+*.pyc
