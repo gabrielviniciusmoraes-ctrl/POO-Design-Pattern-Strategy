@@ -1,7 +1,7 @@
 # Sistema de Pagamento de Lanchonete — POO com Design Pattern Strategy
 
-Atividade de Engenharia de Software: escolher um problema, apresentar a solução
-usando Programação Orientada a Objetos e aplicar um Design Pattern.
+Atividade de Engenharia de Software: 
+
 
 **Problema escolhido:** cálculo do total de um pedido de lanchonete conforme a forma de pagamento.
 **Design Pattern utilizado:** Strategy.
